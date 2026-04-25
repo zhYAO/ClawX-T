@@ -137,6 +137,19 @@ const electronAPI = {
         'openclaw:getConfigDir',
         'openclaw:getSkillsDir',
         'openclaw:getCliCommand',
+        // Orchestration (clawX-T v1)
+        'orchestration:list',
+        'orchestration:create',
+        'orchestration:delete',
+        'orchestration:loadCanvas',
+        'orchestration:saveCanvas',
+        'orchestration:secret.set',
+        'orchestration:secret.fingerprint',
+        'orchestration:secret.delete',
+        'orchestration:compile',
+        'orchestration:validate',
+        'orchestration:writeCompiled',
+        'orchestration:readCompiledTarget',
       ];
 
       if (validChannels.includes(channel)) {

@@ -63,6 +63,7 @@ import {
 import { validateApiKeyWithProvider } from '../services/providers/provider-validation';
 import { appUpdater } from './updater';
 import { registerHostApiProxyHandlers } from './ipc/host-api-proxy';
+import { registerOrchestrationIpc } from '../orchestration/ipc-handlers';
 import {
   isLaunchAtStartupKey,
   isProxyKey,
@@ -87,6 +88,9 @@ export function registerIpcHandlers(
 
   // Gateway handlers
   registerGatewayHandlers(gatewayManager, mainWindow);
+
+  // Orchestration handlers (clawX-T v1)
+  registerOrchestrationIpc(ipcMain);
 
   // ClawHub handlers
   registerClawHubHandlers(clawHubService);
